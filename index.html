@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aprende Guitarra</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Aprende a Tocar Guitarra</h1>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Acordes</a>
+<a href="#">Contacto</a>
+</nav>
+
+<section>
+<h2>¿Por qué aprender guitarra?</h2>
+<p>La guitarra es uno de los instrumentos más populares del mundo. Con práctica puedes tocar canciones increíbles.</p>
+</section>
+
+<button onclick="mensaje()">Consejo de guitarra</button>
+<button onclick="cambiarColor()">cambia de color</button>
+
+<h2>Practica tus canciones</h2>
+
+<input type="text" id="tarea" placeholder="Escribe una canción">
+<button onclick="agregar()">Agregar</button>
+
+<ul id="lista"></ul>
+
+<h2>Contáctanos</h2>
+
+<form onsubmit="return validar()">
+
+<input type="text" id="nombre" placeholder="Nombre">
+<input type="email" id="correo" placeholder="Correo">
+
+<button type="submit">Enviar</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
